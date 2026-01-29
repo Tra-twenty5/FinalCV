@@ -1,0 +1,14 @@
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/last_cv
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/flutter_assets/assets/Tra.jpg
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/user/Project/last_cv/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.json
